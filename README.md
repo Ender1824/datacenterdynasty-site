@@ -1,3 +1,3 @@
-# megawattmogul-site
+# datacenterdynasty-site
 
-Website for Megawatt Mogul at https://megawattmogul.kportal.net (GitHub Pages). Source of truth: `site/` in the app repo.
+Website for Datacenter Dynasty at https://datacenterdynasty.kportal.net (GitHub Pages). Source of truth: `site/` in the app repo.
